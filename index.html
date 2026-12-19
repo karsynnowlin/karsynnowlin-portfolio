@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karsyn Nowlin, Ph.D. | Senior Counsel &amp; Empirical Legal Scholar</title>
+  <meta name="description" content="Academic dossier, peer-reviewed publications, and open-source computational antitrust research of Karsyn Nowlin, Ph.D. — Senior Counsel & Empirical Legal Scholar in Antitrust, Competition Policy, and Technology Regulation." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Karsyn Nowlin",
+    "honorificSuffix": "Ph.D., LL.M., LL.B.",
+    "jobTitle": "Senior Counsel & Head of Empirical Antitrust Analytics",
+    "email": "mailto:nowlinkarsyn67@gmail.com",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of California, Berkeley School of Law" },
+      { "@type": "CollegeOrUniversity", "name": "Columbia Law School" },
+      { "@type": "CollegeOrUniversity", "name": "University of Edinburgh School of Law" }
+    ],
+    "knowsLanguage": ["English", "French"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --paper: #faf8f5;
+      --surface: #ffffff;
+      --ink: #18181b;
+      --ink-secondary: #4a4a52;
+      --ink-muted: #71717a;
+      --burgundy: #7c1d2e;
+      --burgundy-faint: #f7eef0;
+      --rule: #e4e0d8;
+      --rule-strong: #c8c2b6;
+      --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.7;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Academic Masthead Rule */
+    .top-bar {
+      height: 5px;
+      background: var(--burgundy);
+      width: 100%;
+    }
+
+    .shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    /* Left Sticky Dossier Rail */
+    aside.rail {
+      position: sticky;
+      top: 2.25rem;
+      padding-right: 1.75rem;
+      border-right: 1px solid var(--rule);
+    }
+
+    .monogram {
+      display: inline-block;
+      font-family: var(--serif);
+      font-size: 0.82rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      border-bottom: 1.5px solid var(--burgundy);
+      padding-bottom: 0.2rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    aside.rail h1 {
+      font-family: var(--serif);
+      font-size: 2.05rem;
+      line-height: 1.18;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.45rem;
+    }
+
+    .credentials-line {
+      font-family: var(--serif);
+      font-style: italic;
+      color: var(--ink-secondary);
+      font-size: 0.98rem;
+      margin-bottom: 1rem;
+    }
+
+    .role-summary {
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.35rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .toc {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .toc a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: space-between;
+      transition: color 0.15s ease;
+    }
+
+    .toc a:hover { color: var(--burgundy); }
+
+    .rail-meta {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .rail-meta strong {
+      display: block;
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--ink-muted);
+    }
+
+    .rail-meta a {
+      color: var(--burgundy);
+      text-decoration: none;
+      font-weight: 500;
+      word-break: break-all;
+    }
+
+    .rail-meta a:hover { text-decoration: underline; }
+
+    /* Main Editorial Column */
+    main.dossier {
+      min-width: 0;
+    }
+
+    section.chapter {
+      margin-bottom: 3.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    section.chapter:last-of-type {
+      border-bottom: none;
+      margin-bottom: 1rem;
+    }
+
+    .chapter-kicker {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--burgundy);
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    h2.chapter-heading {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 1.35rem;
+    }
+
+    .statement {
+      font-family: var(--serif);
+      font-size: 1.18rem;
+      line-height: 1.75;
+      color: var(--ink);
+      margin-bottom: 1.4rem;
+    }
+
+    .practice-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--burgundy);
+      padding: 1.1rem 1.15rem;
+    }
+
+    .pillar h3 {
+      font-family: var(--serif);
+      font-size: 0.98rem;
+      margin-bottom: 0.35rem;
+      color: var(--ink);
+    }
+
+    .pillar p {
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    /* Publications Ledger */
+    ol.pub-list {
+      list-style: none;
+      counter-reset: pub-counter;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    ol.pub-list li {
+      counter-increment: pub-counter;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 1.25rem 1.4rem;
+      position: relative;
+    }
+
+    .pub-citation {
+      font-family: var(--serif);
+      font-size: 1.01rem;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    .pub-citation::before {
+      content: "[" counter(pub-counter) "] ";
+      font-family: var(--mono);
+      font-size: 0.84rem;
+      color: var(--burgundy);
+      font-weight: 700;
+    }
+
+    .pub-journal {
+      font-style: italic;
+    }
+
+    .pub-tags {
+      margin-top: 0.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+    }
+
+    .chip {
+      font-size: 0.73rem;
+      padding: 0.15rem 0.55rem;
+      background: var(--burgundy-faint);
+      color: var(--burgundy);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    details.bibtex {
+      margin-top: 0.55rem;
+      font-size: 0.8rem;
+    }
+
+    details.bibtex summary {
+      cursor: pointer;
+      color: var(--ink-muted);
+      font-weight: 600;
+      user-select: none;
+    }
+
+    details.bibtex pre {
+      margin-top: 0.45rem;
+      padding: 0.75rem;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      overflow-x: auto;
+      color: var(--ink-secondary);
+    }
+
+    /* Software & Empirical Repositories */
+    .repo-stack {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .repo-entry {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 1.4rem 1.5rem;
+    }
+
+    .repo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .repo-header h3 {
+      font-family: var(--serif);
+      font-size: 1.16rem;
+      color: var(--ink);
+    }
+
+    .repo-slug {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--burgundy);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .repo-slug:hover { text-decoration: underline; }
+
+    .repo-entry p {
+      font-size: 0.91rem;
+      color: var(--ink-secondary);
+      margin-bottom: 0.85rem;
+    }
+
+    .method-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .method-tag {
+      font-family: var(--mono);
+      font-size: 0.73rem;
+      padding: 0.18rem 0.5rem;
+      border: 1px solid var(--rule-strong);
+      color: var(--ink-secondary);
+      background: var(--paper);
+    }
+
+    /* Appointments & Experience */
+    .appointments {
+      display: grid;
+      gap: 1.75rem;
+    }
+
+    .appt {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 1.25rem;
+    }
+
+    .appt-period {
+      font-family: var(--mono);
+      font-size: 0.79rem;
+      color: var(--ink-muted);
+      padding-top: 0.2rem;
+    }
+
+    .appt-body h3 {
+      font-family: var(--serif);
+      font-size: 1.12rem;
+      color: var(--ink);
+    }
+
+    .appt-inst {
+      font-size: 0.91rem;
+      color: var(--burgundy);
+      font-weight: 600;
+      margin-bottom: 0.55rem;
+    }
+
+    .appt-body ul {
+      padding-left: 1.1rem;
+      color: var(--ink-secondary);
+      font-size: 0.91rem;
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    /* Education & Methods Table */
+    .degree-list {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .degree-item {
+      background: var(--surface);
+      border-left: 3px solid var(--burgundy);
+      border-top: 1px solid var(--rule);
+      border-right: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 1.1rem 1.35rem;
+    }
+
+    .degree-top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .degree-school {
+      color: var(--burgundy);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin: 0.15rem 0 0.4rem;
+    }
+
+    .degree-notes {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .methods-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+
+    footer.colophon {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 900px) {
+      .shell {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 2rem 1.25rem 3.5rem;
+      }
+      aside.rail {
+        position: static;
+        border-right: none;
+        border-bottom: 1px solid var(--rule);
+        padding-right: 0;
+        padding-bottom: 1.75rem;
+      }
+      .practice-pillars, .methods-grid { grid-template-columns: 1fr; }
+      .appt { grid-template-columns: 1fr; gap: 0.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar"></div>
+
+  <div class="shell">
+    <!-- Sticky Left Rail -->
+    <aside class="rail">
+      <div class="monogram">Curriculum &amp; Dossier</div>
+      <h1>Karsyn Nowlin</h1>
+      <div class="credentials-line">Ph.D. (Berkeley) &bull; LL.M. (Columbia) &bull; LL.B. (Edinburgh)</div>
+      <p class="role-summary">
+        Senior Counsel &amp; Head of Empirical Antitrust Analytics at Latham &amp; Watkins LLP. Interdisciplinary competition lawyer and empirical legal scholar specializing in U.S. and EU merger control, algorithmic pricing regulation, and structural econometrics.
+      </p>
+
+      <ul class="toc">
+        <li><a href="#overview"><span>I. Research &amp; Practice</span><span>&sect;1</span></a></li>
+        <li><a href="#publications"><span>II. Peer-Reviewed Articles</span><span>&sect;2</span></a></li>
+        <li><a href="#software"><span>III. Empirical Repositories</span><span>&sect;3</span></a></li>
+        <li><a href="#appointments"><span>IV. Legal &amp; Academic Posts</span><span>&sect;4</span></a></li>
+        <li><a href="#education"><span>V. Doctoral &amp; Law Degrees</span><span>&sect;5</span></a></li>
+        <li><a href="#methods"><span>VI. Econometric &amp; Legal Stack</span><span>&sect;6</span></a></li>
+      </ul>
+
+      <div class="rail-meta">
+        <div>
+          <strong>Chambers &amp; Residence</strong>
+          Washington, D.C. &amp; Oklahoma City, OK
+        </div>
+        <div>
+          <strong>Direct Correspondence</strong>
+          <a href="mailto:nowlinkarsyn67@gmail.com">nowlinkarsyn67@gmail.com</a>
+        </div>
+        <div>
+          <strong>Open-Source Code &amp; Corpora</strong>
+          <a id="gh-profile-link" href="https://github.com/karsynnowlin" target="_blank" rel="noopener">github.com/karsynnowlin</a>
+        </div>
+        <div>
+          <strong>Working Languages</strong>
+          English (Native) &bull; French (Native / Bilingual)
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Scholarly & Practice Content -->
+    <main class="dossier">
+
+      <!-- Section I -->
+      <section id="overview" class="chapter">
+        <div class="chapter-kicker">Section I &bull; Practice &amp; Scholarship</div>
+        <h2 class="chapter-heading">Empirical Antitrust, Merger Control &amp; Algorithmic Governance</h2>
+        <p class="statement">
+          Combining doctoral training in Jurisprudence and Social Policy from UC Berkeley with over a decade of AmLaw 10 antitrust practice and federal appellate scholarship, Karsyn Nowlin leads quantitative litigation defense, Hart-Scott-Rodino (HSR) Second Request strategy, and European Commission merger clearance for Fortune 100 technology, healthcare, and financial institutions.
+        </p>
+
+        <div class="practice-pillars">
+          <div class="pillar">
+            <h3>Structural Merger Econometrics</h3>
+            <p>BLP random-coefficients demand estimation, GUPPI/unilateral effects merger simulation, and 2023 DOJ/FTC Merger Guidelines HHI risk modeling.</p>
+          </div>
+          <div class="pillar">
+            <h3>Algorithmic Market Forensics</h3>
+            <p>Difference-in-differences causal inference on automated pricing systems and evidentiary admissibility standards under Federal Rule of Evidence 702.</p>
+          </div>
+          <div class="pillar">
+            <h3>Computational Jurisprudence</h3>
+            <p>Directed citation network analysis, Cox proportional-hazards appellate survival modeling, and transformer topic classification across federal dockets.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section II -->
+      <section id="publications" class="chapter">
+        <div class="chapter-kicker">Section II &bull; Selected Scholarship</div>
+        <h2 class="chapter-heading">Peer-Reviewed Publications</h2>
+
+        <ol class="pub-list">
+          <li>
+            <div class="pub-citation">
+              <strong>Nowlin, K.</strong> (2025). &ldquo;Algorithmic Pricing and Tacit Collusion: Empirical Evidence from Automated Retail Markets.&rdquo; <span class="pub-journal">Journal of Legal Studies</span>, 54(1), 112&ndash;149.
+            </div>
+            <div class="pub-tags">
+              <span class="chip">Sherman Act &sect; 1</span>
+              <span class="chip">Algorithmic Collusion</span>
+              <span class="chip">Panel DiD Econometrics</span>
+            </div>
+            <details class="bibtex">
+              <summary>BibTeX Citation</summary>
+              <pre>@article{nowlin2025algorithmic,
+  author  = {Nowlin, Karsyn},
+  title   = {Algorithmic Pricing and Tacit Collusion: Empirical Evidence from Automated Retail Markets},
+  journal = {Journal of Legal Studies},
+  year    = {2025},
+  volume  = {54},
+  number  = {1},
+  pages   = {112--149}
+}</pre>
+            </details>
+          </li>
+
+          <li>
+            <div class="pub-citation">
+              <strong>Nowlin, K.</strong>, &amp; Vance, M. (2023). &ldquo;Measuring Judicial Deference in Digital Merger Challenges: A Computational Text Analysis, 2000&ndash;2022.&rdquo; <span class="pub-journal">Journal of Empirical Legal Studies</span>, 20(3), 518&ndash;554.
+            </div>
+            <div class="pub-tags">
+              <span class="chip">Clayton Act &sect; 7</span>
+              <span class="chip">Computational Text Analysis</span>
+              <span class="chip">Judicial Deference</span>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub-citation">
+              <strong>Nowlin, K.</strong> (2022). &ldquo;Evidentiary Thresholds for Algorithmic Forensics Under Federal Rule of Evidence 702.&rdquo; <span class="pub-journal">Stanford Technology Law Review</span>, 25(2), 204&ndash;248.
+            </div>
+            <div class="pub-tags">
+              <span class="chip">FRE 702 / Daubert</span>
+              <span class="chip">Algorithmic Auditing</span>
+              <span class="chip">Expert Econometric Proof</span>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub-citation">
+              <strong>Nowlin, K.</strong>, &amp; Chen, R. (2020). &ldquo;Divergent Enforcement of the GDPR: Panel Evidence from European Data Protection Authorities.&rdquo; <span class="pub-journal">International Review of Law and Economics</span>, 64, 105941.
+            </div>
+            <div class="pub-tags">
+              <span class="chip">EU Data Governance</span>
+              <span class="chip">Cross-National Panel Models</span>
+              <span class="chip">Regulatory Enforcement</span>
+            </div>
+          </li>
+
+          <li>
+            <div class="pub-citation">
+              <strong>Nowlin, K.</strong> (2018). &ldquo;Network Effects and Market Definition in Two-Sided Digital Platforms.&rdquo; <span class="pub-journal">Berkeley Technology Law Journal</span>, 33(4), 1105&ndash;1142.
+            </div>
+            <div class="pub-tags">
+              <span class="chip">Two-Sided Platforms</span>
+              <span class="chip">SSNIP &amp; Market Definition</span>
+              <span class="chip">Indirect Network Effects</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Section III -->
+      <section id="software" class="chapter">
+        <div class="chapter-kicker">Section III &bull; Open-Access Code &amp; Research Replication</div>
+        <h2 class="chapter-heading">Computational Antitrust &amp; Econometric Repositories</h2>
+
+        <div class="repo-stack">
+          <article class="repo-entry">
+            <div class="repo-header">
+              <h3>HSR Second Request Risk Scorer &amp; 2023 Merger Guidelines Simulator</h3>
+              <a class="repo-slug" data-repo="hsr-merger-guidelines-risk-simulator" href="https://github.com/karsynnowlin/hsr-merger-guidelines-risk-simulator" target="_blank" rel="noopener">
+                github.com/karsynnowlin/hsr-merger-guidelines-risk-simulator &nearr;
+              </a>
+            </div>
+            <p>
+              Implements structural concentration screening comparing the 2010 Horizontal Merger Guidelines against the 2023 DOJ/FTC Guideline 1 presumptions (Post-HHI &gt; 1,800 with &Delta;HHI &gt; 100, or combined share &gt; 30% with &Delta;HHI &gt; 100), paired with calibrated multinomial logit Bertrand-Nash price equilibrium simulation, GUPPI calculation, and Second Request probability scoring.
+            </p>
+            <div class="method-bar">
+              <span class="method-tag">Python / SciPy</span>
+              <span class="method-tag">2023 Merger Guidelines</span>
+              <span class="method-tag">Nash-Bertrand Logit</span>
+              <span class="method-tag">HHI &amp; GUPPI</span>
+            </div>
+          </article>
+
+          <article class="repo-entry">
+            <div class="repo-header">
+              <h3>Algorithmic Pricing Tacit Collusion &amp; FRE 702 DiD Forensics</h3>
+              <a class="repo-slug" data-repo="algorithmic-pricing-collusion-econometrics" href="https://github.com/karsynnowlin/algorithmic-pricing-collusion-econometrics" target="_blank" rel="noopener">
+                github.com/karsynnowlin/algorithmic-pricing-collusion-econometrics &nearr;
+              </a>
+            </div>
+            <p>
+              Simulates competing Q-learning automated pricing agents against static Bertrand-Nash and joint-monopoly benchmarks to measure supra-competitive profit convergence (&Delta;), alongside a Two-Way Fixed-Effects Difference-in-Differences (TWFE DiD) retail panel estimator with market-clustered standard errors and pre-trend falsification tests.
+            </p>
+            <div class="method-bar">
+              <span class="method-tag">Statsmodels</span>
+              <span class="method-tag">Two-Way Fixed Effects DiD</span>
+              <span class="method-tag">Q-Learning Pricing</span>
+              <span class="method-tag">FRE 702 Pre-Trend Diagnostics</span>
+            </div>
+          </article>
+
+          <article class="repo-entry">
+            <div class="repo-header">
+              <h3>Federal Antitrust Precedent Network &amp; CourtListener Corpus Pipeline</h3>
+              <a class="repo-slug" data-repo="federal-antitrust-precedent-network" href="https://github.com/karsynnowlin/federal-antitrust-precedent-network" target="_blank" rel="noopener">
+                github.com/karsynnowlin/federal-antitrust-precedent-network &nearr;
+              </a>
+            </div>
+            <p>
+              Directed doctrinal citation graph spanning Sherman Act &sect;&sect; 1&ndash;2 and Clayton Act &sect; 7 jurisprudence with CourtListener REST API v4 search integration, computing PageRank and HITS authority/hub centrality and tracking federal appellate resolution timelines.
+            </p>
+            <div class="method-bar">
+              <span class="method-tag">NetworkX</span>
+              <span class="method-tag">CourtListener API v4</span>
+              <span class="method-tag">PageRank &amp; HITS Authority</span>
+              <span class="method-tag">Appellate Timelines</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section IV -->
+      <section id="appointments" class="chapter">
+        <div class="chapter-kicker">Section IV &bull; Career History</div>
+        <h2 class="chapter-heading">Legal Practice &amp; Academic Appointments</h2>
+
+        <div class="appointments">
+          <div class="appt">
+            <div class="appt-period">Jan 2023 &ndash; Present</div>
+            <div class="appt-body">
+              <h3>Senior Counsel &amp; Head of Empirical Antitrust Analytics</h3>
+              <div class="appt-inst">Latham &amp; Watkins LLP &bull; Washington, D.C.</div>
+              <ul>
+                <li>Lead empirical litigation support and economic defense strategies for Fortune 100 technology, healthcare, and financial services clients before the DOJ Antitrust Division, FTC, and European Commission.</li>
+                <li>Deploy Difference-in-Differences causal inference, Berry-Levinsohn-Pakes (BLP) structural demand estimation, merger simulation models, and transformer-based classification across multi-million-document discovery corpora.</li>
+                <li>Architected an internal Regulatory Risk Scoring Pipeline integrating historical DOJ/FTC enforcement dockets (1995&ndash;2026) with HHI concentration metrics to forecast HSR Second Request probabilities with high out-of-sample calibration.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="appt">
+            <div class="appt-period">Apr 2020 &ndash; Dec 2022</div>
+            <div class="appt-body">
+              <h3>Postdoctoral Research Fellow &amp; Lecturer in Law</h3>
+              <div class="appt-inst">Georgetown University Law Center &bull; Washington, D.C.</div>
+              <ul>
+                <li>Directed quantitative research on federal appellate antitrust jurisprudence and taught upper-level J.D./LL.M. seminars in Computational Legal Studies and Digital Market Regulation.</li>
+                <li>Applied Cox proportional-hazards survival analysis to appellate timelines, neural topic modeling (BERTopic) across 45,000+ federal judicial opinions, and panel econometric evaluations of state privacy statutes.</li>
+                <li>Designed and released the open-access Federal Antitrust Precedent Corpus (1890&ndash;2022), adopted by 120+ legal and economics researchers internationally.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="appt">
+            <div class="appt-period">Mar 2016 &ndash; Mar 2020</div>
+            <div class="appt-body">
+              <h3>Graduate Student Researcher</h3>
+              <div class="appt-inst">Berkeley Center for Law &amp; Technology (BCLT), UC Berkeley &bull; Berkeley, CA</div>
+              <ul>
+                <li>Conducted empirical investigations on platform self-preferencing, standard-essential patent (SEP) litigation outcomes, and cross-national GDPR enforcement using propensity score matching and citation network analysis.</li>
+                <li>Co-authored three competition policy white papers cited in U.S. House Judiciary Subcommittee hearings on digital competition; supervised six law and data science fellows.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="appt">
+            <div class="appt-period">Jul 2013 &ndash; Dec 2015</div>
+            <div class="appt-body">
+              <h3>Associate, Antitrust &amp; Competition Practice</h3>
+              <div class="appt-inst">Cleary Gottlieb Steen &amp; Hamilton LLP &bull; New York, NY</div>
+              <ul>
+                <li>Advised multinational corporations on Hart-Scott-Rodino (HSR) pre-merger notifications, international cartel defense, and U.S./EU competition compliance.</li>
+                <li>Drafted 18+ HSR filings and economic advocacy white papers before DOJ and FTC staff; coordinated cross-border Second Request document productions exceeding 2.4 million records across four jurisdictions with zero compliance sanctions.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section V -->
+      <section id="education" class="chapter">
+        <div class="chapter-kicker">Section V &bull; Academic Formation</div>
+        <h2 class="chapter-heading">Education</h2>
+
+        <div class="degree-list">
+          <div class="degree-item">
+            <div class="degree-top">
+              <span>Ph.D. in Jurisprudence and Social Policy</span>
+              <span>2020</span>
+            </div>
+            <div class="degree-school">University of California, Berkeley, School of Law &bull; Berkeley, CA</div>
+            <div class="degree-notes">
+              <strong>Dissertation (Distinction):</strong> <em>Algorithmic Collusion and Evidentiary Thresholds: An Empirical Assessment of Automated Pricing Enforcement in U.S. and EU Competition Law</em>. Focus: Econometrics of Antitrust, Causal Inference, and Computational Text Analysis.
+            </div>
+          </div>
+
+          <div class="degree-item">
+            <div class="degree-top">
+              <span>Master of Laws (LL.M.), Corporate Governance &amp; Regulatory Policy</span>
+              <span>2013</span>
+            </div>
+            <div class="degree-school">Columbia Law School &bull; New York, NY</div>
+            <div class="degree-notes">
+              <strong>Harlan Fiske Stone Scholar.</strong> Concentration in Hart-Scott-Rodino merger control, U.S. securities regulation, and cross-border competition compliance.
+            </div>
+          </div>
+
+          <div class="degree-item">
+            <div class="degree-top">
+              <span>Bachelor of Laws (LL.B.)</span>
+              <span>2012</span>
+            </div>
+            <div class="degree-school">University of Edinburgh School of Law &bull; Edinburgh, United Kingdom</div>
+            <div class="degree-notes">
+              <strong>Dean's Merit List (2010&ndash;2012).</strong> Senior Honours Thesis on European Union State Aid jurisprudence and digital market competition standards.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section VI -->
+      <section id="methods" class="chapter">
+        <div class="chapter-kicker">Section VI &bull; Methods &amp; Research Infrastructure</div>
+        <h2 class="chapter-heading">Quantitative, Legal &amp; Discovery Stack</h2>
+
+        <div class="methods-grid">
+          <div class="pillar">
+            <h3>Econometrics &amp; Statistical Computing</h3>
+            <p>Causal Inference (DiD, PSM, Synthetic Controls), Structural Demand (BLP), Cox Survival Analysis, Bayesian Hierarchical Modeling, Citation Graphs &bull; Python, R, Stata, SQL, LaTeX, Git.</p>
+          </div>
+          <div class="pillar">
+            <h3>Legal Databases &amp; E-Discovery</h3>
+            <p>CourtListener Bulk Data &amp; REST API, PACER / RECAP API, RelativityOne, Westlaw Precision, Lexis+ AI, Bloomberg Law, Tableau &bull; U.S. Antitrust, EU Competition, FRE 702, GDPR &amp; AI Governance.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="colophon">
+        <span>&copy; <span id="yr"></span> Karsyn Nowlin, Ph.D. All rights reserved.</span>
+        <span>Antitrust, Competition Policy &amp; Empirical Legal Studies</span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Change this single constant if you choose a different GitHub handle for Karsyn
+    const GITHUB_HANDLE = "karsynnowlin";
+
+    document.getElementById("yr").textContent = new Date().getFullYear();
+    const profileLink = document.getElementById("gh-profile-link");
+    if (profileLink) {
+      profileLink.href = `https://github.com/${GITHUB_HANDLE}`;
+      profileLink.textContent = `github.com/${GITHUB_HANDLE}`;
+    }
+    document.querySelectorAll("[data-repo]").forEach((link) => {
+      const repo = link.getAttribute("data-repo");
+      link.href = `https://github.com/${GITHUB_HANDLE}/${repo}`;
+      link.innerHTML = `github.com/${GITHUB_HANDLE}/${repo} &nearr;`;
+    });
+  </script>
+</body>
+</html>
